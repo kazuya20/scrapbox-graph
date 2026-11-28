@@ -90,9 +90,3 @@ scrapbox-graph my-private-project --open
 ## ライセンス
 
 [MIT License](LICENSE) 
-
-| ライブラリ | ライセンス |
-|---|---|
-| [requests](https://github.com/psf/requests) | Apache License 2.0 |
-| [pyvis](https://github.com/WestHealth/pyvis) | BSD 3-Clause License |
-| [vis-network](https://github.com/visjs/vis-network) | Apache License 2.0 / MIT License |
