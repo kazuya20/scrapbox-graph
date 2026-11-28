@@ -5,8 +5,7 @@ Scrapbox(Cosense)プロジェクトのページとリンクを、Obsidian のグ
 
 
 
-<!-- スクリーンショットをここに置く -->
-<!-- ![グラフビューの例](docs/screenshot.png) -->
+![グラフビューの例](docs/screenshot.png)
 
 ## できること
 
