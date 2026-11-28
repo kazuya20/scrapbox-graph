@@ -1,0 +1,48 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# ---- 仮想環境 ----
+.venv/
+venv/
+env/
+
+# ---- ビルド成果物 ----
+build/
+dist/
+
+# ---- テスト・lint のキャッシュ ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---- このツールが作るもの ----
+# 取得したデータ(非公開プロジェクトのタイトルやリンクが入るので、絶対に公開しない)
+.cache/
+# 出力した HTML(同上)
+*-graph.html
+# pyvis が cdn_resources="local" のときに作るフォルダ
+lib/
+
+# ---- 認証情報・個人設定 ----
+# connect.sid などを書いたファイル
+.env
+.env.*
+!.env.example
+*.sid
+
+# ---- AI ツールの作業フォルダ ----
+Claude outputs/
+.yomiyasu/
+
+# ---- エディタ・OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
